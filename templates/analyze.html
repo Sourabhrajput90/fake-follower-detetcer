@@ -1,0 +1,76 @@
+      
+      {% extends "base.html" %}
+
+{% block body %}
+<div class="outer">
+    <div class="inner">
+
+        <div class="d-header">
+            <h1>Detect Fake Followers</h1>
+        </div>
+
+        <div class="summary-text">
+            Social media accounts often have followers who are inactive, fake, or bots. Detecting 
+            these fake followers helps you understand the real engagement of your profile. 
+        </div>
+
+        <!-- Form -->
+        <form action="/analyze" method="POST">
+            <div class="in-detect">
+                <input type="text" name="username" placeholder="Enter Instagram Username" required>
+            </div>
+
+            <div class="btn-detect">
+                <button type="submit" class="btn-detect">Detect</button>
+            </div>
+        </form>
+
+        <!-- Show result below the button -->
+        {% if result %}
+        <div class="result-area">
+            <h3>Analysis for {{ username }}:</h3>
+            <p>Fake Followers: {{ result.fake_percentage }}%</p>
+            <p>Real Followers: {{ result.real_percentage }}%</p>
+        </div>
+        {% elif error %}
+        <div class="error-msg">{{ error }}</div>
+        {% endif %}
+
+             <div class="extra-info">
+            <h3>Why Detect Fake Followers?</h3>
+            <ul>
+                <li>Fake followers reduce the accuracy of your engagement rate.</li>
+                <li>Brands prefer profiles with real active followers.</li>
+                <li>Knowing your real followers helps in better marketing decisions.</li>
+                <li>Detecting bots and inactive accounts keeps your account healthy.</li>
+                <li>Regular analysis helps maintain credibility and audience trust.</li>
+            </ul>
+
+            <h3>Tips to Maintain Authentic Followers</h3>
+            <ul>
+                <li>Engage actively with your real followers through posts and stories.</li>
+                <li>Remove inactive or suspicious followers regularly.</li>
+                <li>Post meaningful content that attracts real engagement.</li>
+                <li>Use analytics to track engagement trends.</li>
+                <li>Collaborate with genuine influencers to increase real followers.</li>
+            </ul>
+
+            <h3>Common Signs of Fake Followers</h3>
+            <ul>
+                <li>Very low activity or no posts.</li>
+                <li>Profile pictures missing or generic images.</li>
+                <li>Username contains random letters/numbers.</li>
+                <li>Follow/Unfollow spam behavior.</li>
+                <li>Comment spam without real engagement.</li>
+            </ul>
+
+            <h3>Additional Advice</h3>
+            <p>Use this tool regularly to monitor your account. Removing fake followers improves 
+            your engagement rate and makes your account more attractive to brands and real users.</p>
+        </div>
+
+
+    </div>
+</div>
+{% endblock body %}
+

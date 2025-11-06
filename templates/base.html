@@ -1,0 +1,59 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="static/style.css"  rel="stylesheet">
+    <title>Fake followers finder</title>
+</head>
+<body>
+
+    <div class="wrapper">
+        {% if not hide_nav %}
+
+
+    <div class="nav">
+
+        <div class="left-nev">
+            <img src="static/add-friend.png"  alt="follower">
+
+            <div class="fake-text">
+            FAKE FOLLOWERS DETECTOR
+        </div>
+        </div>
+       
+
+        <div class="right-nev">
+            <ul>
+                <li><a href="/">Home</a></li>
+                <li><a href="/help">Help</a></li>
+                    {% if 'name' in session %}
+                    <li><a href="/logout">Logout</a></li>
+                    {% else %}
+
+                <li><a href="/login">Login</a></li>
+                {% endif %}
+            </ul>
+
+        </div>
+
+    </div>
+{% endif %}
+   
+        {% block body %}
+       
+        {% endblock body %}
+        
+        {% if not hide_footer %}
+
+   <footer class="site-footer">
+    <div class="footer-content">
+        <p>&copy; 2025 Fake Followers Detector. All rights reserved.</p>
+    </div>
+</footer>
+    {% endif %}
+
+    </div>
+</body>
+</html>

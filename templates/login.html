@@ -1,0 +1,38 @@
+{% extends "base.html" %}
+
+{% block body %}
+
+<div class="log-main">
+    <div class="outer-form">
+
+<form action="/login"  method="POST">
+    <div class="form-head">
+       
+        <h2>Login To Fake Detecter</h2>
+    </div>
+
+     {% if error %}
+    <div class="error-msg">{{ error }}</div>
+  {% endif %}
+<div class="em">
+<label for="text">Username : </label><br>
+    <input type="text" placeholder="Enter your username" name="name" required>
+
+</div>
+<div class="pass">
+    <label for="password">Password : </label><br>
+    <input type="password" placeholder="Enter your password" name="password" required> 
+</div>
+
+  <div class="submit"><br>
+    <button type="submit" class="login-btn">Login</button>
+    </div>
+
+    <div class="no-account">
+    <p>Don't have an account? <a href="/signup">Sign up</a></p>
+    </div>
+    
+</form>
+</div>
+</div>
+{% endblock body%}

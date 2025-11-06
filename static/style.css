@@ -1,0 +1,376 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+html, body {
+    height: 100%;
+}
+
+
+.nav{
+    width: 100%;
+    height: 50px;
+    background-color: rgba(77, 48, 241, 0.589);
+    display: flex;
+}
+
+.left-nev img{
+    height: 38px;
+    margin: 7px 9px;
+}
+
+.right-nev{
+   height: 50px;
+   width: 50%;
+ 
+}
+
+.left-nev{
+    height: 50px;
+    width: 50%;
+    display: flex;
+}
+
+.fake-text{
+    font-size: 17px;
+    font-weight: bold;
+    color: white;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    margin: 12px 15px;
+}
+
+.right-nev ul{
+    display: flex;
+    justify-content: end;
+    list-style: none;
+    gap: 37px;
+    margin: 12px 18px;
+    cursor: pointer;
+   
+}
+
+.right-nev ul a{
+    text-decoration: none;
+    color: white;
+}
+
+ .right-nev ul a:hover{
+    text-decoration: underline;
+    color: black;
+     text-underline-offset: 5px; 
+}
+
+.site-footer {
+    background-color: rgba(77, 48, 241, 0.589);
+    color: white;
+    padding: 20px 0;
+    text-align: center;
+    font-family: Arial, sans-serif;
+}
+
+.site-footer p {
+    margin: 5px 0;
+    font-size: 14px;
+}
+
+.wrapper {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh; 
+}
+
+.main{
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 150px 0;   /* margin ki jagah padding */
+    background-color: #E6E6FA; 
+}
+
+.div-header{
+    /* color: white; */
+    display: flex;
+    justify-content: center;
+    position: relative;
+    top: 12px;
+    right: 14px;
+}
+.div-text{
+    display: flex;
+    justify-content: center;
+    position: relative;
+    top: 91px;
+    right: 21px;
+}
+.div-btn{
+    display: flex;
+    justify-content: center;
+    position: relative;
+    top: 111px;
+    right: 20px;
+
+}
+
+.btn-get-started {
+    background: linear-gradient(90deg, #00ffff, #00bfff);
+    color: #222;
+    font-size: 16px;
+    font-weight: bold;
+    padding: 14px 40px;
+    border: none;
+    border-radius: 30px;
+    cursor: pointer;
+    transition: all 0.4s ease;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.25);
+    position: relative;
+    overflow: hidden;
+    text-decoration: none;
+}
+
+.btn-get-started::before {
+    content: "";
+    position: absolute;
+    left: -50%;
+    top: 0;
+    width: 50%;
+    height: 100%;
+    background: rgba(255, 255, 255, 0.2);
+    transform: skewX(-20deg);
+    transition: all 0.5s ease;
+}
+
+.btn-get-started:hover::before {
+    left: 150%;
+}
+
+.btn-get-started:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.35);
+}
+
+.btn-get-started:focus {
+    outline: none;
+}
+
+.log-main{
+    flex: 1;
+    display: flex;
+    justify-content: center;
+}
+
+.outer-form{
+    height: 406px;
+    width: 75%;
+    box-sizing: border-box;
+    overflow: hidden;
+    display: flex;
+    justify-content: center;
+    margin: 66px 48px;
+    padding-top: 50px;
+    border-radius: 10px;
+}
+
+input{
+    width: 303px;
+    height: 34px;
+    margin: 13px 0;
+    padding: 2px 12px;
+}
+
+.em{
+    font-size: 22px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+.pass{
+    font-size: 22px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+.con-pass{
+    font-size: 22px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+.login-btn {
+    background-color: #007bff;
+    color: white;
+    border: none;
+    padding: 14px 147px;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.login-btn:hover {
+    background-color: #0056b3;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 10px rgba(0, 123, 255, 0.3);
+}
+
+.submit{
+    position: relative;
+    bottom: 20px;
+}
+
+.form-head{
+    position: relative;
+    bottom: 52px;
+    left: 26px;
+
+}
+
+.sign-main{
+    flex: 1;
+    display: flex;
+    justify-content: center;
+}
+
+.sign-form{
+    width: 75%;
+    box-sizing: border-box;
+    overflow: hidden;
+    display: flex;
+    justify-content: center;
+    margin: 16px 48px;
+    padding-top: 50px;
+    border-radius: 10px;
+
+}
+.sign-head{
+    position: relative;
+    bottom: 39px;
+    left: 50px;
+}
+
+.error-msg {
+  background: #ffe6e6;
+  color: #b30000;
+  padding: 10px 15px;
+  border-radius: 6px;
+  margin-bottom: 12px;
+  border: 1px solid #ffb3b3;
+}
+
+/* Outer wrapper */
+.outer {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    padding: 50px 0;
+}
+
+/* Inner container */
+.inner {
+    width: 60%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* Header */
+.d-header h1 {
+    font-size: 32px;
+    color: #333;
+    margin-bottom: 20px;
+}
+
+/* Main summary */
+.summary-text {
+    font-size: 16px;
+    line-height: 1.6;
+    color: #333;
+    text-align: justify;
+    margin-bottom: 25px;
+}
+
+/* Input field */
+.in-detect input {
+    width: 100%;
+    max-width: 400px;
+    padding: 10px 12px;
+    margin-bottom: 20px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    font-size: 16px;
+}
+
+/* Detect button */
+.btn-detect a {
+    background-color: #007BFF;
+    color: white;
+    padding: 12px 25px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: bold;
+    transition: all 0.3s ease;
+}
+
+.btn-detect a:hover {
+    background-color: #0056b3;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+}
+
+/* Extra info / scrollable section */
+.extra-info {
+    width: 100%;
+    max-width: 700px;
+    background-color: #f5f5f5;
+    padding: 25px;
+    border-radius: 10px;
+    margin-top: 30px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    font-size: 15px;
+    line-height: 1.6;
+    color: #555;
+    max-height: 400px;
+    overflow-y: auto;
+}
+
+/* Extra info headings */
+.extra-info h3 {
+    color: #222;
+    margin-bottom: 10px;
+    font-size: 18px;
+}
+
+/* Extra info lists */
+.extra-info ul {
+    margin-left: 20px;
+    margin-bottom: 15px;
+}
+
+/* Scrollbar style */
+.extra-info::-webkit-scrollbar {
+    width: 8px;
+}
+
+.extra-info::-webkit-scrollbar-thumb {
+    background-color: #007BFF;
+    border-radius: 4px;
+}
+
+.extra-info::-webkit-scrollbar-track {
+    background-color: #e0e0e0;
+    border-radius: 4px;
+}
+
+.result-area {
+    margin-top: 20px;
+    padding: 15px;
+    background-color: #f0f8ff;
+    border-radius: 10px;
+    text-align: center;
+    font-weight: bold;
+}
+.error-msg {
+    color: red;
+    margin-top: 10px;
+    font-weight: bold;
+    text-align: center;
+}
